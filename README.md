@@ -1,14 +1,14 @@
 # 👋 Hi, I'm Himanshu Sharma!
 
-### AI/ML Enthusiast & Software Engineer | Open to Full-time Roles
+### Python Backend Developer | FastAPI, PostgreSQL & REST APIs | India & UAE
 
-I'm a passionate developer focused on building intelligent systems, data-driven applications, and interactive simulations. Currently pursuing my **B.Tech in Computer Science (Artificial Intelligence & Machine Learning)** at Kalinga University, following a **CS Diploma** (9.17 CGPA), where I served as the Vice President of the CS & IT Department.
+I build Python backends with **FastAPI** and **PostgreSQL**. Based in **Raipur, Chhattisgarh, India**, I am available to work **remotely now from India** and open to **relocating to the UAE after graduation** (expected May 2027). Currently pursuing my **B.Tech in Computer Science (Artificial Intelligence & Machine Learning)** at Kalinga University, following a **Diploma in Computer Science and Engineering** (9.21 CGPA), where I served as the Vice President of the Infinity Club.
 
 ---
 
 ## 🚀 Interactive Portfolio Website
 
-Check out my full personal portfolio, redesigned with a modern glassmorphic look, interactive particle network, scrolling timeline, project and skill category filters, and direct resume downloads:
+Check out my personal engineering portfolio featuring dedicated technical case studies (`AegisPact.AI`, `OnBoard NOVA`, `Movie Recommendation`), an 8-project archive, dark/light themes, and accessible static-first architecture:
 
 👉 **[Explore my Live Portfolio Site!](https://himanshush31.github.io/My_Portfolio/)**
 
@@ -16,8 +16,22 @@ Check out my full personal portfolio, redesigned with a modern glassmorphic look
 
 ## 🛠️ My Technical Stack & Toolkit
 
-### 🧠 Artificial Intelligence & Data Science
+### ⚙️ Backend, APIs & Testing
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+### 🗄️ Databases & Cloud Services
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL_Database-003B57?style=flat-square&logo=databases&logoColor=white)
+![SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+
+### 🧠 Artificial Intelligence & Data Science
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square&logo=scikit-learn&logoColor=white)
 ![Deep Learning](https://img.shields.io/badge/Deep_Learning-29B6F6?style=flat-square&logo=google-ai&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
@@ -34,33 +48,32 @@ Check out my full personal portfolio, redesigned with a modern glassmorphic look
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Unity](https://img.shields.io/badge/Unity_3D-000000?style=flat-square&logo=unity&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-### 🗄️ Databases & Cloud Services
-![SQL](https://img.shields.io/badge/SQL_Database-003B57?style=flat-square&logo=databases&logoColor=white)
-![SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
 ---
 
 ## 💼 Work Experience
 
-- **AI & Automation Intern** @ *Risedge Academy* (March 2026 - April 2026)
-  - Researched and prototyped **Generative AI and Embedded Learning applications** for industrial automation workflows, optimizing task efficiency and documentation.
-  - Compiled comprehensive technical reports detailing pipeline use-cases, tools, and performance outcomes for senior stakeholders.
-  - Collaborated with cross-functional team members to design and brainstorm innovative AI solutions and system automation.
-  - Created high-quality audio-visual educational materials to train external partners on newly deployed automation tools.
-  - Delivered custom projects and software prototypes within strict sprints and deadlines, maintaining robust version control.
+- **AI & Automation Intern** @ *IPCS Global* (March 2026 – April 2026 · Raipur, Chhattisgarh, India)
+  - Created 120+ audio and video lessons explaining technical concepts and emerging technologies.
+  - Researched AI and industrial automation and wrote technical reports on the findings.
+  - Applied generative AI tools to educational and organizational tasks.
 
-- **Python Developer Freelancer (Part-time)** @ *Outlier* (May 2025 - September 2025)
-  - **Automation & Optimization:** Engineered 15+ Python automation scripts, reducing manual processing time by ~40% and system latency by ~30%.
-  - **AI Integration:** Integrated AI-driven features into 3+ production environments, resolving critical system bottlenecks.
+- **Prompt Engineer** @ *Soul AI* (January 2024 – June 2024)
+  - Reviewed 60+ prompts and model responses for coding and analytical tasks.
+  - Checked responses against a scoring rubric and flagged reasoning errors, unsupported claims, and formatting problems.
+  - Refined prompts and wrote reference answers explaining how to meet task requirements.
 
-- **Prompt Engineer Freelancer (Part-time)** @ *Soul AI by Deccan AI* (February 2025 - May 2025)
-  - **Prompt Engineering:** Designed 150+ high-quality LLM prompts, improving AI content consistency and quality scores by ~25%.
-  - **Model Research:** Evaluated 10+ GenAI architectures; partnered with R&D teams to implement data-driven fine-tuning strategies.
+- **Python Developer** @ *Outlier* (July 2023 – December 2023)
+  - Reviewed AI-generated solutions to 45+ Python tasks for correctness, efficiency, edge cases, and PEP 8 compliance.
+  - Wrote and debugged Python scripts and unit tests for model training benchmarks.
+  - Explained logic errors and trade-offs between execution time and memory use in written reviews.
+
+- **Vice President** @ *Infinity Club - Kalinga University* (August 2022 – May 2023 · Raipur, Chhattisgarh, India)
+  - Led 10+ student volunteers and ran 20+ events for 400+ students, including technical workshops and quizzes.
+  - Coordinated volunteer assignments and event resources with faculty and student leaders.
 
 ---
 
@@ -78,17 +91,17 @@ Check out my full personal portfolio, redesigned with a modern glassmorphic look
 
 | Project Card / Name | Tech Stack | Quick Links | Description |
 | :--- | :--- | :--- | :--- |
+| **🏥 Clinipharm_IQ** | `Python`, `SQL`, `pytest`, `GitHub Actions` | [📁 Repo](https://github.com/HimanshuSh31/Clinipharm_IQ) | Pharmacy order backend saving orders, line items, and stock changes in one database transaction with `pytest` rollback/insufficient-stock tests and GitHub Actions CI. |
+| **🤖 AegisPact.AI** | `Python`, `FastAPI`, `RAG`, `NLP`, `MLOps` | [📁 Repo](https://github.com/HimanshuSh31/AegisPact.AI) | FastAPI contract & compliance auditor combining keyword and vector search (Hybrid RAG) to map semantic queries to clauses with original-page references and Ragas evaluation. |
 | **💼 Personal Wealth Manager** | `Python`, `PyQt6`, `SQLite` | [📁 Repo](https://github.com/HimanshuSh31/Personal-Wealth-Manager) | Secure desktop app featuring encrypted storage and interactive Plotly visualization dashboards. |
-| **🏥 Clinipharm_IQ** | `Python`, `SQL` | [📁 Repo](https://github.com/HimanshuSh31/Clinipharm_IQ) | Role-based operations dashboard with interactive database transactional workflows. |
 | **👁️ Computer Vision Face Detector** | `Python`, `OpenCV`, `Dlib` | [📁 Repo](https://github.com/HimanshuSh31/Face-Detection) | Real-time object tracking utilizing CNNs, Haar Cascades, and HOG models. |
 | **🎮 Customer is King** | `Unity`, `C#`, `Firebase` | [📁 Repo](https://github.com/HimanshuSh31/Customer-is-King) | Strategic business simulation game with database-driven broker trading environments. |
-| **🎬 Movie Recommendation System** | `Python`, `Jupyter` | [📁 Repo](https://github.com/HimanshuSh31/Movie_Recommendation_System) | Personalized title selector implementing collaborative filtering and item-similarity engines. |
-| **🏍️ Bike Showroom Management** | `C#`, `.NET`, `SQL Server` | [📁 Repo](https://github.com/HimanshuSh31/Bike_Showroom_Management) | Enterprise automation platform for inventory control, billing invoicing, and sales logs. |
-| **🎵 Music Recommendation System** | `Python`, `Pandas`, `NumPy` | [📁 Repo](https://github.com/HimanshuSh31/Music_Recommendation_System) | Recommendation system generating popularity weights and cosine similarity suggestions. |
-| **👾 Tic-Tac-Toe** | `HTML`, `CSS`, `JavaScript` | [📁 Repo](https://github.com/HimanshuSh31/Tic_Tac_Toe) · [🌐 Live Demo](https://himanshush31.github.io/Tic_Tac_Toe/) | Space-themed interactive Tic-Tac-Toe browser game featuring a responsive layout and nebula aesthetics. |
-| **✊ Stone Paper Scissors** | `HTML`, `CSS`, `JavaScript` | [📁 Repo](https://github.com/HimanshuSh31/Stone_Paper_Scissor) · [🌐 Live Demo](https://himanshush31.github.io/Stone_Paper_Scissor/) | Classic hand-game simulator featuring score-tracking and automated computer decision logic. |
-| **🧠 OnBoard NOVA** | `Python`, `Streamlit`, `LLMs` | [📁 Repo](https://github.com/HimanshuSh31/OnBoard_AI) | AI-powered onboarding assistant leveraging LLMs to streamline query resolution, reducing response times by ~40%. |
-| **🤖 AegisPact.AI** | `Python`, `RAG`, `NLP`, `MLOps` | [📁 Repo](https://github.com/HimanshuSh31/AegisPact.AI) | Automated Multi-Modal Contract & Compliance Auditor with Hybrid RAG (Dense + BM25) and Ragas evaluation scorecards. |
+| **🎬 Movie Recommendation System** | `Python`, `Scikit-Learn`, `Jupyter` | [📁 Repo](https://github.com/HimanshuSh31/Movie_Recommendation_System) | Content-based recommender system powered by TF-IDF vectorization and cosine similarity. |
+| **🏍️ Bike Showroom Management** | `VB.NET`, `.NET`, `MS Access` | [📁 Repo](https://github.com/HimanshuSh31/Bike_Showroom_Management) | Desktop showroom management application for inventory tracking, sales billing, servicing, and Crystal Reports. |
+| **🎵 Music Recommendation System** | `Python`, `Pandas`, `NumPy` | [📁 Repo](https://github.com/HimanshuSh31/Music_Recommendation_System) | Recommender system combining popularity ranking with Jaccard co-occurrence item-similarity engines. |
+| **👾 Tic-Tac-Toe** | `HTML`, `CSS`, `JavaScript` | [📁 Repo](https://github.com/HimanshuSh31/Tic_Tac_Toe) · [🌐 Live Demo](https://himanshush31.github.io/Tic_Tac_Toe/) | Cosmos-themed browser Tic-Tac-Toe game featuring Minimax AI, analytics dashboard, turn timer, and keyboard navigation. |
+| **✊ Stone Paper Scissors** | `HTML`, `CSS`, `JavaScript` | [📁 Repo](https://github.com/HimanshuSh31/Stone_Paper_Scissor) · [🌐 Live Demo](https://himanshush31.github.io/Stone_Paper_Scissor/) | Classic browser hand-game featuring single-player AI and local Two-Player pass-and-play modes with round history. |
+| **🧠 OnBoard NOVA** | `Python`, `NiceGUI`, `Gemini` | [📁 Repo](https://github.com/HimanshuSh31/OnBoard_AI) | AI-powered onboarding assistant with document retrieval across policy guides and Google Gemini Q&A. |
 
 
 ---
@@ -111,10 +124,11 @@ Verified digital credentials issued by accredited platforms:
 
 ## 📬 Let's Connect!
 
-I'm currently seeking full-time roles in AI/ML engineering, data analysis, and software development. Feel free to reach out:
+I'm looking for full-time Python, backend, or junior software engineer roles in India or the UAE (available remotely now from India, and open to UAE relocation after May 2027). Feel free to reach out:
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/himanshu-sharma31/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/himanshush31)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail)](mailto:himanshu.sharma3100@gmail.com)
+[![Mobile](https://img.shields.io/badge/Mobile-%2B91_8529154560-2EA44F?style=for-the-badge)](tel:+918529154560)
 [![Interactive Portfolio](https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge&logo=google-chrome&logoColor=white)](https://himanshush31.github.io/My_Portfolio/)
 
 ---
