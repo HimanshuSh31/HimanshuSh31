@@ -8,9 +8,9 @@ I build Python backends with **FastAPI** and **PostgreSQL**. Based in **Raipur, 
 
 ## 🚀 Interactive Portfolio Website
 
-Check out my personal engineering portfolio featuring dedicated technical case studies (`AegisPact.AI`, `OnBoard NOVA`, `Movie Recommendation`), an 8-project archive, dark/light themes, and accessible static-first architecture:
+Check out my personal engineering portfolio featuring dedicated technical case studies (`AegisPact.AI`, `OnboardAI — Nova`, `Movie Recommendation`), a collapsible project archive, dark/light themes, zero-dependency Node.js build scripts, and Playwright + `axe-core` accessibility verification:
 
-👉 **[Explore my Live Portfolio Site!](https://himanshush31.github.io/My_Portfolio/)**
+👉 **[Explore my Live Portfolio Site!](https://himanshush31.github.io/My_Portfolio/)** · **[📁 Portfolio Repo](https://github.com/HimanshuSh31/My_Portfolio)**
 
 ---
 
@@ -20,12 +20,19 @@ Check out my personal engineering portfolio featuring dedicated technical case s
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ### 🗄️ Databases & Cloud Services
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
 ![SQL](https://img.shields.io/badge/SQL_Database-003B57?style=flat-square&logo=databases&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
@@ -34,6 +41,7 @@ Check out my personal engineering portfolio featuring dedicated technical case s
 ### 🧠 Artificial Intelligence & Data Science
 ![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat-square&logo=scikit-learn&logoColor=white)
 ![Deep Learning](https://img.shields.io/badge/Deep_Learning-29B6F6?style=flat-square&logo=google-ai&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
@@ -42,14 +50,17 @@ Check out my personal engineering portfolio featuring dedicated technical case s
 ![Jupyter](https://img.shields.io/badge/Jupyter_Notebook-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 ### 💻 Software & Web Development
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=.net&logoColor=white)
-![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![PyQt6](https://img.shields.io/badge/PyQt6-41CD52?style=flat-square&logo=qt&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=.net&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity_3D-000000?style=flat-square&logo=unity&logoColor=white)
 
 ---
@@ -91,17 +102,21 @@ Check out my personal engineering portfolio featuring dedicated technical case s
 
 | Project Card / Name | Tech Stack | Quick Links | Description |
 | :--- | :--- | :--- | :--- |
-| **🏥 Clinipharm_IQ** | `Python`, `SQL`, `pytest`, `GitHub Actions` | [📁 Repo](https://github.com/HimanshuSh31/Clinipharm_IQ) | Pharmacy order backend saving orders, line items, and stock changes in one database transaction with `pytest` rollback/insufficient-stock tests and GitHub Actions CI. |
-| **🤖 AegisPact.AI** | `Python`, `FastAPI`, `RAG`, `NLP`, `MLOps` | [📁 Repo](https://github.com/HimanshuSh31/AegisPact.AI) | FastAPI contract & compliance auditor combining keyword and vector search (Hybrid RAG) to map semantic queries to clauses with original-page references and Ragas evaluation. |
-| **💼 Personal Wealth Manager** | `Python`, `PyQt6`, `SQLite` | [📁 Repo](https://github.com/HimanshuSh31/Personal-Wealth-Manager) | Secure desktop app featuring encrypted storage and interactive Plotly visualization dashboards. |
-| **👁️ Computer Vision Face Detector** | `Python`, `OpenCV`, `Dlib` | [📁 Repo](https://github.com/HimanshuSh31/Face-Detection) | Real-time object tracking utilizing CNNs, Haar Cascades, and HOG models. |
+| **🏥 Clinipharm IQ** | `Python`, `FastAPI`, `Streamlit`, `PostgreSQL`, `SQLite`, `pytest`, `GitHub Actions` | [📁 Repo](https://github.com/HimanshuSh31/Clinipharm_IQ) · [🌐 Demo](https://clinipharm-iq.streamlit.app/) | Clinical pharmacy platform with Admin/Customer Streamlit portals, Bearer-authenticated FastAPI API, atomic order/stock transactions, clinical safety checks, and `pytest` CI. |
+| **🤖 AegisPact.AI** | `Python`, `FastAPI`, `Celery`, `PostgreSQL`, `Redis`, `Qdrant`, `Next.js 14`, `Ollama`, `Ragas` | [📁 Repo](https://github.com/HimanshuSh31/AegisPact.AI) | Multi-modal contract & compliance auditor with `pdfplumber`/OCR parsing, Hybrid RAG (`BM25` + `Qdrant` RRF), page/clause citations, `Ragas` scorecards, and Next.js 14 review UI. |
+| **🔮 Astro By Shiv** | `React 18`, `Vite`, `Tailwind v4`, `Express`, `Swiss Ephemeris`, `Neon Postgres` | [📁 Repo](https://github.com/astrobyshiv/astrobyshiv-web) · [🌐 Live](https://astrobyshiv.vercel.app) | Bilingual (`en`/`hi`) Vedic consultation platform with slot booking, UPI checkout, server-side Kundli/Dasha/matchmaking calculations, `/admin` workstation, and SEO-prerendered PWA. |
+| **💼 WalletTracker** | `Python`, `PyQt6`, `WebEngine`, `Plotly`, `Encrypted SQLite`, `ReportLab` | [📁 Repo](https://github.com/HimanshuSh31/Personal-Wealth-Manager) | PIN-protected offline desktop finance manager with SQLCipher/AES-256 storage, 6 Plotly charts, multi-currency (`INR`/`AED`/GCC) tracking, and bank PDF statement imports. |
+| **🩺 VitaVault** | `React 19`, `TypeScript`, `Vite`, `Encrypted IndexedDB`, `Tesseract.js`, `PDF.js` | 🔒 Local-First PWA | AES-256-GCM encrypted Personal & Family EHR PWA (English, Hindi, Arabic RTL) with client-side OCR, biomarker trend charts, and hybrid BM25 + TF-IDF clinical RAG copilot. |
+| **✈️ VoyageVault** | `React 19`, `TypeScript`, `Express 5`, `SQLite`, `Leaflet`, `MapLibre GL` | 🔒 Local-First App | Travel journal, itinerary planner, Indian railway Dijkstra route tracker, great-circle aviation logbook (METAR/TAF & CO₂ analytics), offline MapLibre maps, and WinRT OCR vault. |
+| **🏠 BrickVault (`PropVault`)** | `React 19`, `TypeScript`, `Vite`, `Dexie`, `Recharts`, `Zod`, `IndexedDB` | 🔒 Local-First PWA | Zero-network offline PWA (`connect-src 'none'` CSP) for property, tenant, rent escalation, electricity spike, maintenance, P&L reporting, and AES-256-GCM encrypted backups. |
+| **🧠 OnboardAI — Nova** | `Python`, `NiceGUI`, `Google Gemini` | [📁 Repo](https://github.com/HimanshuSh31/OnBoard_AI) | AI-powered employee onboarding assistant combining keyword-overlap document retrieval across 18 HR/IT policy guides with grounded Google Gemini Q&A. |
+| **👁️ Face Detection** | `Python`, `OpenCV`, `Dlib`, `Matplotlib` | [📁 Repo](https://github.com/HimanshuSh31/Face-Detection) | Modular computer vision toolkit comparing OpenCV Haar Cascades, Dlib HOG, and Dlib MMOD CNN face/object detectors across static images. |
+| **🎬 Movie Recommendation** | `Python`, `Pandas`, `NumPy`, `Scikit-Learn`, `Jupyter` | [📁 Repo](https://github.com/HimanshuSh31/Movie_Recommendation_System) | Content-based recommender over 4,803 TMDB films using `TfidfVectorizer`, pairwise `cosine_similarity`, and `difflib` typo-tolerant title matching. |
+| **🎵 Music Recommendation** | `Python`, `Pandas`, `NumPy`, `Jupyter` | [📁 Repo](https://github.com/HimanshuSh31/Music_Recommendation_System) | Recommender combining global popularity ranking with Jaccard co-occurrence item-similarity collaborative filtering over a Million Song Dataset subset. |
+| **🏍️ Bike Showroom Management** | `VB.NET`, `.NET 3.5`, `Crystal Reports`, `MS Access` | [📁 Repo](https://github.com/HimanshuSh31/Bike_Showroom_Management) | Windows Forms MDI desktop app for showroom purchasing, sales billing, stock tracking, vehicle servicing workflows, and Crystal Reports. |
 | **🎮 Customer is King** | `Unity`, `C#`, `Firebase` | [📁 Repo](https://github.com/HimanshuSh31/Customer-is-King) | Strategic business simulation game with database-driven broker trading environments. |
-| **🎬 Movie Recommendation System** | `Python`, `Scikit-Learn`, `Jupyter` | [📁 Repo](https://github.com/HimanshuSh31/Movie_Recommendation_System) | Content-based recommender system powered by TF-IDF vectorization and cosine similarity. |
-| **🏍️ Bike Showroom Management** | `VB.NET`, `.NET`, `MS Access` | [📁 Repo](https://github.com/HimanshuSh31/Bike_Showroom_Management) | Desktop showroom management application for inventory tracking, sales billing, servicing, and Crystal Reports. |
-| **🎵 Music Recommendation System** | `Python`, `Pandas`, `NumPy` | [📁 Repo](https://github.com/HimanshuSh31/Music_Recommendation_System) | Recommender system combining popularity ranking with Jaccard co-occurrence item-similarity engines. |
-| **👾 Tic-Tac-Toe** | `HTML`, `CSS`, `JavaScript` | [📁 Repo](https://github.com/HimanshuSh31/Tic_Tac_Toe) · [🌐 Live Demo](https://himanshush31.github.io/Tic_Tac_Toe/) | Cosmos-themed browser Tic-Tac-Toe game featuring Minimax AI, analytics dashboard, turn timer, and keyboard navigation. |
-| **✊ Stone Paper Scissors** | `HTML`, `CSS`, `JavaScript` | [📁 Repo](https://github.com/HimanshuSh31/Stone_Paper_Scissor) · [🌐 Live Demo](https://himanshush31.github.io/Stone_Paper_Scissor/) | Classic browser hand-game featuring single-player AI and local Two-Player pass-and-play modes with round history. |
-| **🧠 OnBoard NOVA** | `Python`, `NiceGUI`, `Gemini` | [📁 Repo](https://github.com/HimanshuSh31/OnBoard_AI) | AI-powered onboarding assistant with document retrieval across policy guides and Google Gemini Q&A. |
+| **👾 Tic-Tac-Toe — Galaxy Edition** | `HTML5`, `CSS3`, `JavaScript` | [📁 Repo](https://github.com/HimanshuSh31/Tic_Tac_Toe) · [🌐 Demo](https://himanshush31.github.io/Tic_Tac_Toe/) | Glassmorphic browser game with 3-tier Minimax AI, 15s turn timer, undo/swipe controls, keyboard grid navigation, and `localStorage` analytics. |
+| **✊ Stone, Paper, Scissors** | `HTML5`, `CSS3`, `JavaScript` | [📁 Repo](https://github.com/HimanshuSh31/Stone_Paper_Scissor) · [🌐 Demo](https://himanshush31.github.io/Stone_Paper_Scissor/) | Lightweight browser game featuring vs AI and Two-Player pass-and-play modes, live scoreboard, and round history. |
 
 
 ---
